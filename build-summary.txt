@@ -1,0 +1,9 @@
+Extracted from the supplied Quartus flow report (not a new compilation).
+Flow Status                        ; Successful - Wed Oct 28 14:07:10 2026
+Quartus Prime Version              ; 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Top-level Entity Name              ; multiplier
+Family                             ; MAX 10
+Device                             ; 10M50DAF484C7G
+Total logic elements               ; 18 / 49,760 ( < 1 % )
+Total registers                    ; 0
+Total pins                         ; 12 / 360 ( 3 % )
